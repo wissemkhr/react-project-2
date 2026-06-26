@@ -1,11 +1,9 @@
 name: workflow
 on: 
-    push:
-        - 'main'
-
+    - push
 jobs:
     test: 
-        runs-on: ubuntu-lates
+        runs-on: ubuntu-latest
         steps:
             - name: test
               run: echo "hello world"
